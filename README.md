@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0066FF&height=250&section=header&text=BRUKE%20AWOL&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0066FF&height=250&section=header&text=BIRUK%20AWOL&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40" width="100%"/>
 </p>
 
 <!-- ===================== STATS BADGES ===================== -->
