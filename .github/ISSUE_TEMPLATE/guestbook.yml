@@ -1,0 +1,23 @@
+name: "Sign the Guestbook"
+description: Leave a friendly message on my profile.
+title: "[Guestbook] "
+labels: ["guestbook"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Your name or handle
+    validations:
+      required: true
+  - type: input
+    id: from
+    attributes:
+      label: Where are you visiting from?
+      placeholder: City, Country
+  - type: textarea
+    id: message
+    attributes:
+      label: Your message
+      description: Feedback, encouragement or a hello is all welcome.
+    validations:
+      required: true

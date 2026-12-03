@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-label="Animated heartbeat line">
+<defs></defs>
+<path d="M0 30H400L420 30L435 6L450 54L465 30L480 30H800L815 30L830 10L845 50L860 30H1200" fill="none" stroke="#0A2A66" stroke-width="2"/><path d="M0 30H400L420 30L435 6L450 54L465 30L480 30H800L815 30L830 10L845 50L860 30H1200" fill="none" stroke="#4D94FF" stroke-width="3" stroke-dasharray="260 1400" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="260" to="-1400" dur="3.2s" repeatCount="indefinite"/></path>
+</svg>

@@ -1,0 +1,42 @@
+name: "Work With Me"
+description: Tell me about your project, role or idea.
+title: "[Opportunity] "
+labels: ["opportunity"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reaching out. Share a few details and I will reply as soon as I can.
+  - type: input
+    id: name
+    attributes:
+      label: Your name and organisation
+      placeholder: Jane Doe, Acme Inc.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you looking for?
+      options:
+        - Full-time role
+        - Freelance project
+        - Collaboration or open source
+        - Speaking or mentoring
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Project or role details
+      description: Goals, tech stack, timeline and budget range if relevant.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Best way to reach you
+      placeholder: Email, LinkedIn or Telegram
+    validations:
+      required: true
