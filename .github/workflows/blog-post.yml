@@ -17,5 +17,5 @@ jobs:
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           # TODO: replace with your real feed (dev.to, Medium, Hashnode, or your own site)
-          feed_list: "https://dev.to/feed/YOUR-USERNAME"
+          feed_list: "https://dev.to/feed/birukd"
           max_post_count: 5
