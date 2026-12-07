@@ -848,7 +848,7 @@ export function verifyQrToken(token, secret) {
 <h3 align="center">Latest Posts</h3>
 
 <!-- BLOG-POST-LIST:START -->
-- Posts will appear here once the blog workflow is configured.
+- [Smart Transit: Building an AI-Powered Smart Bus System for Addis Ababa](https://dev.to/birukd/smart-transit-building-an-ai-powered-smart-bus-system-for-addis-ababa-1dcl)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="center">Topics I Write About</h3>
